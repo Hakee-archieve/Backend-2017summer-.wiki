@@ -3,9 +3,9 @@
 ## [17/08/22]
 ### connect with MySQL
 ![](https://github.com/jshagold/Backend-2017summer-/blob/master/image/mysql.PNG?raw=true)
- .createConnection();
- .connect(function(){});
- console.log(""); 사용
+* .createConnection();
+* .connect(function(){});
+* console.log(""); 사용
 ### [/routes/find_people]
 * 구인게시판 db폴더. 
 * 종류, 장소, 시간, 개인메세지, 투표를 입력받는다.
