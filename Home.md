@@ -17,6 +17,6 @@ Welcome to the Backend-2017summer- wiki!
 
 ## [Backend]
 - connect DB and node.js
-- url
+- how to configure url
 
 
