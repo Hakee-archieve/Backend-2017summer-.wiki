@@ -1,3 +1,22 @@
 Welcome to the Backend-2017summer- wiki!
 
+###[구인sns]
+* 자유게시판
+	1. 회원 -> 프로필
+	2. 제목, 내용, 댓글(답글)
+* 구인
+	1. 종류
+	2. 장소
+	3. 시간
+	4. 개인메세지, 투표
+* 프로필
+	1. 이름
+	2. 전화번호 - 학번
+	3. 이메일
+
+
+## [Backend]
+- connect DB and node.js
+- url
+
 
