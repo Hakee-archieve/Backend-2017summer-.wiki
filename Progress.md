@@ -15,4 +15,5 @@
 - create table 테이블명 ( ... );
 - _id(attribute명) int(데이터타입) not null auto_increment(자동적으로 증가시켜줌),
 - primary key (_id) (테이블 key값을 정해준다.)
-- foreign key(user_id) references user(_id) (다른테이블의 key값을 가져오는것) => foreign key(만든 attribute) references 다른테이블(다른테이블에서 가져올 attribute)
+- foreign key(user_id) references user(_id) (다른테이블의 key값을 가져오는것) 
+=> foreign key(만든 attribute) references 다른테이블(다른테이블에서 가져올 attribute)
