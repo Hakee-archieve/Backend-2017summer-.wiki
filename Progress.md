@@ -2,7 +2,7 @@
 
 ## [17/08/22]
 ### connect with MySQL
-![](https://github.com/jshagold/Backend-2017summer-/blob/master/image/mysql.PNG?raw=true)
+![](https://github.com/jshagold/Backend-2017summer-/blob/master/image/mysql.PNG?raw=true)  
 * .createConnection(); .connect(function(){}); console.log(""); 사용
 
 * DB 생성까지 진행.
@@ -19,3 +19,24 @@
 - foreign key(user_id) references user(_id) (다른테이블의 key값을 가져오는것)  
 => foreign key(만든 attribute) references 다른테이블(다른테이블에서 가져올 attribute)
 
+### node.js
+[app.js]  
+![](https://github.com/jshagold/Backend-2017summer-/blob/feature/db/image/08_23_app.PNG?raw=true)  
+* routes/sign_up파일연동. => var userRouter = require('./routes/sign_up')  
+//app.js와 같은 폴더 안에 있다면 './'로 시작해야 파일을찾는다. 상위폴더면 '../'  
+[connect.js]  
+![](https://github.com/jshagold/Backend-2017summer-/blob/feature/db/image/08_23_mysql_connect.PNG?raw=true)  
+* mysql에 connect하는파일  
+* module.exports = connection으로 다른파일에서 이 파일을 불러올수있다.  
+[sign_up.js]  
+![](https://github.com/jshagold/Backend-2017summer-/blob/feature/db/image/08_23_sign_up.PNG?raw=true)  
+* 회원가입 파일
+* 데이터를 json파일로 받아와서 query문을 사용해 db에 입력
+* router.post('/주소',function(req,res,next){})
+* connection.query('쿼리문',function(){} //function은 콜백함수이다.)  
+  
+  
+[tip]  
+* 크롬 앱'postman'을 써서 테스트해볼수있다.
+* draw.io에서 순서도나 db그림을 그려본다(밑작업)
+* DB에 익숙해지면 ORM(Object Relational Mapping)을 써보는게 좋다.
