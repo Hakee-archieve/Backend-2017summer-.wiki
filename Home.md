@@ -16,6 +16,18 @@ Welcome to the Backend-2017summer- wiki!
 
 
 ## [Backend]
+### [테이블구성]
+* user
+* post
+* comment
+* post_comment
+* find_job
+* find_job_comment
+* category
+* vote
+* tbl_select
+* tbl_select_user
+
 - connect DB and node.js
 - how to configure url
 
