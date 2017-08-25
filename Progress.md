@@ -21,7 +21,9 @@
 
 ### node.js
 [app.js]  
+
 ![](https://github.com/jshagold/Backend-2017summer-/blob/feature/db/image/08_23_app.PNG?raw=true)  
+
 * routes/sign_up파일연동. => var userRouter = require('./routes/sign_up')  
 //app.js와 같은 폴더 안에 있다면 './'로 시작해야 파일을찾는다. 상위폴더면 '../'  
 [connect.js]  
