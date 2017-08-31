@@ -41,4 +41,16 @@
 [tip]  
 * 크롬 앱'postman'을 써서 테스트해볼수있다.
 * draw.io에서 순서도나 db그림을 그려본다(밑작업)
-* DB에 익숙해지면 ORM(Object Relational Mapping)을 써보는게 좋다.
+* DB에 익숙해지면 ORM(Object Relational Mapping)을 써보는게 좋다.  
+
+
+
+## [17/08/24]
+### node.js
+[app.js, routes]
+하위폴더의 파일들을 route하는 index파일생성.
+
+
+### DB
+데이터를 DB에 입력하게함
+
