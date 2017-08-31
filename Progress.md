@@ -48,6 +48,7 @@
 ## [17/08/24]
 ### node.js
 [app.js, routes]
+![](https://github.com/jshagold/Backend-2017summer-/blob/develop/image/index.PNG?raw=true)  
 하위폴더의 파일들을 route하는 index파일생성.
 
 
