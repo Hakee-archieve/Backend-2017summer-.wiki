@@ -101,6 +101,8 @@ password가 올바르게 입력되었으면 session에 email과 name을 저장�
 (sess.username = data['email'] sess.name = result[0].name)  
   
   
+[find_people/posts]  
+  
   
   
 # 위키정리를 꾸준히 합시다
