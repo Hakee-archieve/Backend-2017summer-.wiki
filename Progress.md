@@ -58,17 +58,36 @@
 create table tablename ();
 
 ## [17/09/01]
-DB 테이블 합치기(?) 'join (추가할 테이블이름) on (같은 key값)'
-DB 테이블 이름 변경해서 보여주기 'as'
-ex)
-select로 name, title, content를 보여주고싶을때
+  
+### DB  
+  
+1. 테이블 값 입력=> 'insert into'
+ex) connection.query('insert into 테이블이름 (column이름1, column이름2, ...) values (?,?,...)', [?1,?2,...], function(){})  
+  
+  
+2. 테이블에서 특정한 값 찾아오기=> 'where'
+ex) connection.query('select 찾는이름 from 테이블이름 where 해당이름 = ?', [해당값], function(){})  
+테이블에서 해당이름이 해당값일때의 찾는이름을 가져온다.
+  
+  
+3. 테이블삭제=> 'delete'  
+ex) 'delete fromt 테이블이름'  
+connection.query('delete from 테이블이름 where 해당이름 = ?',[해당값],function(){})  
+해당이름이 해당값인 테이블을 삭제한다. 
+  
+  
+4. 테이블 합치기=> 'join (추가할 테이블이름) on (같은 key값)', 테이블 이름 변경해서 보여주기=> 'as'  
+ex) select로 name, title, content를 보여주고싶을때  
 테이블구성 =>  
 [tablename:find_job  column:name, category_id, user_id]  
 [tablename:category  column:name, title, id]  
 [tablename:user  column:name, content, id]  
-  
+query문 =>  
 'select find_job.name, category.name as author, title, content from find_job  
 join category on find_job.category_id = category.id join user on find_job.id = user.id'
+  
+  
+
 
 
 
