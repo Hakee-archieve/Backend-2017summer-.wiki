@@ -10,7 +10,7 @@ var connection => mysql연결
 
 
 ## [17/08/23]
-### [DB]
+### DB
 * DB 테이블구성.
 - user, post, comment, post_comment, find_job, find_job_comment, category, vote, tbl_select, tbl_select_user
 * 사용 query문  
@@ -86,6 +86,9 @@ query문 =>
 'select find_job.name, category.name as author, title, content from find_job  
 join category on find_job.category_id = category.id join user on find_job.id = user.id'
   
+  
+![](https://github.com/jshagold/Backend-2017summer-/blob/develop/image/08_23_mysql_connect.PNG?raw=true)  
+connection파일을 따로 만들어서 require로 호출하게 함.(중복방지)  
   
   
   
