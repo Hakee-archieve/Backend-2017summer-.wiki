@@ -76,7 +76,9 @@ connection.query('delete from 테이블이름 where 해당이름 = ?',[해당값
 해당이름이 해당값인 테이블을 삭제한다. 
   
   
-4. 테이블 합치기=> 'join (추가할 테이블이름) on (같은 key값)', 테이블 이름 변경해서 보여주기=> 'as'  
+4. 테이블 합치기=> 'join (추가할 테이블이름) on (같은 key값)'  
+테이블 이름 변경해서 보여주기=> 'as'  
+  
 ex) select로 name, title, content를 보여주고싶을때  
 테이블구성 =>  
 [tablename:find_job  column:name, category_id, user_id]  
