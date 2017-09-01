@@ -88,7 +88,7 @@ join category on find_job.category_id = category.id join user on find_job.id = u
   
   
 ![](https://github.com/jshagold/Backend-2017summer-/blob/develop/image/08_23_mysql_connect.PNG?raw=true)  
-connection파일을 따로 만들어서 require로 호출하게 함.(중복방지)  
+* connection파일을 따로 만들어서 require로 호출하게 함.(중복방지)  
   
   
   
