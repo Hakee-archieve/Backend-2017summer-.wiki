@@ -90,8 +90,10 @@ join category on find_job.category_id = category.id join user on find_job.id = u
 connection파일을 따로 만들어서 require로 호출하게 함.(중복방지)  
   
 ### node.js  
-
-  
+[app.js]  
+![](https://github.com/jshagold/Backend-2017summer-/blob/develop/image/session%20setting.PNG?raw=true)  
+session기본세팅.  
+secret은 암호화 패턴이다. 아무값이나 넣으면 된다.  
   
   
   
