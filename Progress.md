@@ -1,4 +1,4 @@
-[TBA]
+[TBA] # 위키정리를 꾸준히 합시다
 
 ## [17/08/22]
 ### connect with MySQL
@@ -54,7 +54,16 @@
 
 ### DB
 데이터를 DB에 입력하게함
-
+create table tablename ();
 
 ## [17/09/01]
-위키정리를 꾸준히 합시다;
+DB 테이블 합치기(?) 'join (추가할 테이블이름) on (같은 key값)'
+DB 테이블 이름 변경해서 보여주기 'as'
+ex)
+select로 name, title, content를 보여주고싶을때
+테이블구성=>[tablename:find_job  column:name, category_id][tablename:category  column:name, title, id][tablename:user  column:name, content]  
+'select find_job.name, category.name as author, title, content from find_job join category on find_job.category_id = category.id'
+
+
+
+# 위키정리를 꾸준히 합시다
