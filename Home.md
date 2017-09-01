@@ -1,6 +1,13 @@
-Welcome to the Backend-2017summer- wiki!
-
-###[구인sns]
+# Welcome to the Backend-2017summer- wiki!  
+  
+## branch방향  
+기능을 만들때는 feature에 branch를 새로 만들어서 시작.  
+기능 완성시에 feature branch를 develop branch에 merge.
+위키 image같은 파일은 바로 develop에 push.   
+  
+  
+### [구인sns]  
+  
 * 자유게시판
 	1. 회원 -> 프로필
 	2. 제목, 내용, 댓글(답글)
