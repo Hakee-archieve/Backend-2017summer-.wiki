@@ -83,7 +83,11 @@ ex) select로 name, title, content를 보여주고싶을때
 [tablename:user  column:name, content, id]  
 query문 =>  
 'select find_job.name, category.name as author, title, content from find_job  
-join category on find_job.category_id = category.id join user on find_job.id = user.id'
+join category on find_job.category_id = category.id join user on find_job.id = user.id'  
+
+
+5. select로 값을 받으면 [rows어쩌고{값:"", 값2:"", ....}] 형태로 출력이 된다.  
+그래서 'var u_id = result[0]._id' 같은 형태로 값을 꺼내온다.  
   
   
 ![](https://github.com/jshagold/Backend-2017summer-/blob/develop/image/08_23_mysql_connect.PNG?raw=true)  
@@ -102,7 +106,15 @@ password가 올바르게 입력되었으면 session에 email과 name을 저장�
   
   
 [find_people/posts]  
+* postman이라는 크롬앱을 이용하면 테스트해보기 편하다.  
+![](https://github.com/jshagold/Backend-2017summer-/blob/develop/image/postman.PNG?raw=true)  
   
   
+* 글 목록을 받아오고 글을 삭제하는 함수 (getlist, delete)  
+![](https://github.com/jshagold/Backend-2017summer-/blob/develop/image/posts%20getlist,%20delete.PNG?raw=true)  
+list를 받아올때 반복문으로 forEach를 사용. 배열에 값을 넣을땐 '배열이름.push(값)'  
+  
+* 글을 하나 보여주는 함수 (get)  
+![](https://github.com/jshagold/Backend-2017summer-/blob/develop/image/posts%20get.PNG?raw=true)  
   
 # 위키정리를 꾸준히 합시다
