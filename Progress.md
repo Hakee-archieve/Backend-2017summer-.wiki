@@ -95,6 +95,11 @@ connection파일을 따로 만들어서 require로 호출하게 함.(중복방�
 session기본세팅.  
 secret은 암호화 패턴이다. 아무값이나 넣으면 된다.  
   
+[sign_in]  
+![](https://github.com/jshagold/Backend-2017summer-/blob/develop/image/sign_in.PNG?raw=true)  
+password가 올바르게 입력되었으면 session에 email과 name을 저장하게 한다.  
+(sess.username = data['email'] sess.name = result[0].name)  
+  
   
   
   
