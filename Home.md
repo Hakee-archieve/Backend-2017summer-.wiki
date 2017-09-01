@@ -1,9 +1,9 @@
 # Welcome to the Backend-2017summer- wiki!  
   
 ## branch방향  
-기능을 만들때는 feature에 branch를 새로 만들어서 시작.  
-기능 완성시에 feature branch를 develop branch에 merge.
-위키 image같은 파일은 바로 develop에 push.   
+* 기능을 만들때는 feature에 branch를 새로 만들어서 시작.  
+* 기능 완성시에 feature branch를 develop branch에 merge.  
+* 위키 image같은 파일은 바로 develop에 push.   
   
   
 ### [구인sns]  
