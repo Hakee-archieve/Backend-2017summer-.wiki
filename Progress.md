@@ -21,7 +21,6 @@ foreign key(user_id) references user(_id) (다른테이블의 key값을 가져�
 
 ### node.js
 [app.js]  
-
 ![](https://github.com/jshagold/Backend-2017summer-/blob/feature/db/image/08_23_app.PNG?raw=true)  
 
 * routes/sign_up파일연동. => var userRouter = require('./routes/sign_up')  
