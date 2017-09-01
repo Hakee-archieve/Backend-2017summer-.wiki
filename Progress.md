@@ -88,8 +88,8 @@ query문 =>
 join category on find_job.category_id = category.id join user on find_job.id = user.id'
   
   
-
-
-
-
+  
+  
+  
+  
 # 위키정리를 꾸준히 합시다
