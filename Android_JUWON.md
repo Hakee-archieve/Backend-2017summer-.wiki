@@ -22,9 +22,12 @@ XML 선언부는 아래와 같은 서식을 따른다. 선언부 선언 시 vers
 XML 요소(Element) 및 속성(Attribute)
 XML 요소는 XML 문서 내에 데이터를 표현하기 위한 태그 정의와 데이터를 말한다. XML 속성은 정보나 데이터를 표현하기 위한 방법이다.
 요소를 만들 때 여는 태그가 있으면 닫는 태그도 있어야 하고 여는 태그는 <요소명>, 닫는 태그는 </요소명> 으로 자세한 것은 아래의 형식을 보자.
+
+```{.xml}
 <element1>데이터</element1>
 <element2 attribute="속성값">데이터</element2>
 <element3 attribute1="속성값" attribute2="속성값">데이터</element3>
+```
 
 
 [안드로이드의 레이아웃 xml 예제 (구조만 보자.)]
