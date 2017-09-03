@@ -6,7 +6,7 @@
 ## 2017-09-03
 ### XML 문법 기초
 
-![20170903-01](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/20170903-01.PNG)
+![20170903-01](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170903-01.PNG)
 
 [XML 파일 예시]
 
