@@ -4,7 +4,7 @@
 1. XML : XML 프로그래밍: 체계적으로 배우는 XML 원리와 응용, 한빛아카데미 (ISBN: 979-11-5664-181-0)
 
 ## 2017-09-03
-XML 문법 기초
+### XML 문법 기초
 
 ![20170903-01](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/20170903-01.PNG)
 
@@ -30,5 +30,6 @@ XML 요소는 XML 문서 내에 데이터를 표현하기 위한 태그 정의�
 <element3 attribute1="속성값" attribute2="속성값">데이터</element3>
 ```
 
+![20170903-02](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170903-02.PNG)
 
 [안드로이드의 레이아웃 xml 예제 (구조만 보자.)]
