@@ -32,4 +32,4 @@ XML 요소는 XML 문서 내에 데이터를 표현하기 위한 태그 정의�
 
 ![20170903-02](https://raw.githubusercontent.com/Mulgist/JaramStudy2017Fall_GitgubWiki_Images/master/Images/20170903-02.PNG)
 
-[안드로이드의 레이아웃 xml 예제 (구조만 보자.)]
+[안드로이드의 레이아웃 xml 예시 (구조만 보자.)]
