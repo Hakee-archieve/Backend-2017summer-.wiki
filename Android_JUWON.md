@@ -14,6 +14,8 @@ XML의 구조는 선언부, 주석으로 되어 있다.
 
 XML 선언부
 XML 선언부는 아래와 같은 서식을 따른다. 선언부 선언 시 version 속성은 필수이며 encoding, standalone은 선택 표현이고 "<?xml"로 시작해야 하며 공백이 있어서는 안된다.
+
+- code block -
     <?xml version="버전" encoding="문자 코드" standalone="yes / no" ?>
 
 XML 요소(Element) 및 속성(Attribute)
