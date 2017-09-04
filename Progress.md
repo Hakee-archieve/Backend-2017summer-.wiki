@@ -118,3 +118,6 @@ list를 받아올때 반복문으로 forEach를 사용. 배열에 값을 넣을�
 ![](https://github.com/jshagold/Backend-2017summer-/blob/develop/image/posts%20get.PNG?raw=true)  
   
 # 위키정리를 꾸준히 합시다
+
+
+[HOME](https://github.com/jshagold/Backend-2017summer-/wiki)
