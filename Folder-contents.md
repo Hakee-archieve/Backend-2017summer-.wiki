@@ -1,5 +1,5 @@
 ### [/routes/find_people]  
-[/posts.js]
+### [/posts.js]
 * category, 제목, 본문, 장소(latitude, longitude), 시간(start_time, end_time)를 post한다. (개인메세지, 투표는 예정)
 * 글번호, category, 제목, 본문, 장소(latitude, longitude), 시간(start_time, end_time), 글쓴이를 get한다.
 * 글의 list를 get한다. 
